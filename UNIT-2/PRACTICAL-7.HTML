@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Styled Input</title>
+  <style>
+    input[type="text"] {
+      border: 1px solid gray;
+      padding: 8px;
+      font-size: 16px;
+      transition: border-color 0.4s, transform 0.4s;
+    }
+    input[type="text"]:focus {
+      border-color: limegreen;
+      transform: rotate(1deg);
+    }
+  </style>
+</head>
+<body style="padding:30px;">
+  <label>Enter Text:</label><br>
+  <input type="text" placeholder="Type here...">
+</body>
+</html>
